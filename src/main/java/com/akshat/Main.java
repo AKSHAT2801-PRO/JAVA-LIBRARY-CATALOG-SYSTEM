@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Welcome to KLANVISION Library Catalog System");
+        System.out.println("Welcome to Library Catalog System");
         Scanner sc = new Scanner(System.in);
         BookStock stock = new BookStock();
         while (true){
